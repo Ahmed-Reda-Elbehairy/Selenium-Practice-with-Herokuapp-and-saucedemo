@@ -1,0 +1,31 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Smoke Test">
+    <test name="Edge Smoke Test">
+        <classes>
+            <class name="Assertions">
+                <methods>
+                    <include name="inValidLogin"/>
+                </methods>
+            </class>
+            <class name="PriorityAndDependency">
+                <methods>
+                    <include name="loginTC"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+    <test name="Chrome Smoke Test">
+        <classes>
+            <class name="Assertions">
+                <methods>
+                    <include name="inValidLogin"/>
+                </methods>
+            </class>
+            <class name="PriorityAndDependency">
+                <methods>
+                    <include name="loginTC"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+</suite>
